@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.python-version
+venv/
+.env
+.vscode/
+
+# PyCharm
+.idea/
+*.iml
+
+# 模型文件
+*.pth
+*.pt
+*.bin
